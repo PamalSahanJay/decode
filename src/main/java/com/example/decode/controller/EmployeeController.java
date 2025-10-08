@@ -17,7 +17,7 @@ public class EmployeeController {
     }
 
 
-    @GetMapping("/allEmployees")
+    @GetMapping("/employeeById")
     public ResponseEntity<String> getEmployeeById() {
         return ResponseEntity.ok("Employee details");
     }
@@ -28,10 +28,10 @@ public class EmployeeController {
         return ResponseEntity.ok(savedEmp);
     }
 
-    @GetMapping("getEmps?salaryGreaterThan={salary}")
-    public ResponseEntity<List<Employee>> getEmployeesWithHighestSalary( @RequestParam("salary") Double salary) {
-        List<Employee> emps = employeeService.getEmployeesWithSalaryGreaterThan(salary);
-        return ResponseEntity.ok(emps);
-    }
+//    @GetMapping("getEmps?salaryGreaterThan={salary}")
+//    public ResponseEntity<List<Employee>> getEmployeesWithHighestSalary( @RequestParam("salary") Double salary) {
+//        List<Employee> emps = employeeService.getEmployeesWithSalaryGreaterThan(salary);
+//        return ResponseEntity.ok(emps);
+//    }
 
 }
